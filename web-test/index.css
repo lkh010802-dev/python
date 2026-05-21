@@ -1,0 +1,24 @@
+/*요소 이름으로 스타일을 적용대상을 선택한다.*/
+/* 요소 이름으로 스타일 적용 */
+h1 {
+    color: blue;
+}
+
+p {
+    color: red;
+}
+
+/* 아이디 */
+#p1 {
+    background-color: yellow;
+}
+
+/* 클래스 */
+.mbca {
+    font-style: italic;
+}
+
+/* 이미지 크기 */
+img {
+    width: 150px;
+}
